@@ -28,7 +28,7 @@ jobs:
 
       # 2. SonarCloud Build Wrapper installieren
       - name: Install Build Wrapper
-        uses: SonarSource/sonarqube-scan-action/install-build-wrapper@70bad232163b09d998ea0707ee80c0ec80798c16
+        uses: SonarSource/sonarqube-scan-action/install-build-wrapper@df8fcbf68e4d0aa897a60b23717c13dec6bfe079
 
       - name: Set Build Directory
         id: strings
